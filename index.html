@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMO — Custom Illuminated Signage for Modern Brands & Spaces</title>
+  <meta name="description" content="LUMO creates premium custom illuminated signage — Glass Neon, LED Neon, 3D Letters, Lightboxes, and Moss Walls. Illuminate Your Brand.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-text">LUMO</span>
+        <span class="nav__logo-dot"></span>
+      </a>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#products" class="nav__link">Products</a></li>
+        <li><a href="#comparison" class="nav__link">Glass vs LED</a></li>
+        <li><a href="#works" class="nav__link">Gallery</a></li>
+        <li><a href="#process" class="nav__link">Process</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="#cta" class="btn btn--sm btn--outline">Get a Quote</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__gradient"></div>
+      <div class="hero__particles" id="particles"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__overline">Custom Illuminated Signage for Modern Brands & Spaces</p>
+      <h1 class="hero__title">
+        <span class="hero__title-line">Illuminate</span>
+        <span class="hero__title-line hero__title-line--accent">Your Brand</span>
+      </h1>
+      <p class="hero__slogan">Light. Form. Identity.</p>
+      <p class="hero__desc">Premium custom-crafted illuminated signs — from traditional glass neon to cutting-edge LED, 3D letters, lightboxes, and living moss walls.</p>
+      <div class="hero__ctas">
+        <a href="#products" class="btn btn--primary">Explore Products</a>
+        <a href="#cta" class="btn btn--ghost">Start Designing <span class="arrow">&rarr;</span></a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">What We Create</span>
+        <h2 class="section-header__title">Premium <span class="text--neon">Illuminated</span> Signage</h2>
+        <p class="section-header__desc">Every piece is custom-designed and handcrafted to bring your vision to light.</p>
+      </div>
+
+      <div class="products__grid">
+        <article class="product-card" data-category="glass-neon">
+          <div class="product-card__media">
+            <img src="https://images.unsplash.com/photo-1563204992-60e3e9d18a78?w=600&h=400&fit=crop&q=80" alt="Glass Neon Sign" loading="lazy">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__badge">Traditional</span>
+            <h3 class="product-card__title">Glass Neon</h3>
+            <p class="product-card__desc">Hand-shaped glass tubes with noble gases for the warmest, most authentic neon glow. Each piece is a work of craftsmanship.</p>
+            <a href="#" class="product-card__link">Learn more <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="led-neon">
+          <div class="product-card__media">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=400&fit=crop&q=80" alt="LED Neon Sign" loading="lazy">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__badge">Modern</span>
+            <h3 class="product-card__title">LED Neon</h3>
+            <p class="product-card__desc">Flexible silicone LED modules delivering vibrant, energy-efficient illumination. Lightweight, durable, and endlessly versatile.</p>
+            <a href="#" class="product-card__link">Learn more <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="letters">
+          <div class="product-card__media">
+            <img src="https://images.unsplash.com/photo-1621886292650-520f76c747ec?w=600&h=400&fit=crop&q=80" alt="3D Letters Signage" loading="lazy">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__badge">Dimensional</span>
+            <h3 class="product-card__title">2D & 3D Letters</h3>
+            <p class="product-card__desc">Bold dimensional lettering with front-lit, back-lit, or edge-lit options. Make your brand unmissable from every angle.</p>
+            <a href="#" class="product-card__link">Learn more <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="lightboxes">
+          <div class="product-card__media">
+            <img src="https://images.unsplash.com/photo-1572120627177-add3f5cdf88b?w=600&h=400&fit=crop&q=80" alt="Lightbox Sign" loading="lazy">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__badge">Versatile</span>
+            <h3 class="product-card__title">Lightboxes</h3>
+            <p class="product-card__desc">Slim, elegant, and ultra-bright fabric or rigid lightboxes. Perfect for retail, exhibitions, and interior branding.</p>
+            <a href="#" class="product-card__link">Learn more <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="moss">
+          <div class="product-card__media">
+            <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=600&h=400&fit=crop&q=80" alt="Moss Wall" loading="lazy">
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__badge">Biophilic</span>
+            <h3 class="product-card__title">Moss & Plant Walls</h3>
+            <p class="product-card__desc">Living preserved moss installations that bring nature indoors. Zero maintenance, maximum visual impact for modern spaces.</p>
+            <a href="#" class="product-card__link">Learn more <span>&rarr;</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison Section -->
+  <section class="comparison" id="comparison">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">Making the Right Choice</span>
+        <h2 class="section-header__title">Glass Neon <span class="text--muted">vs</span> <span class="text--neon">LED Neon</span></h2>
+        <p class="section-header__desc">Understand the differences to choose the perfect illuminated signage for your space.</p>
+      </div>
+
+      <div class="comparison__table">
+        <div class="comparison__headers">
+          <div class="comparison__col-label"></div>
+          <div class="comparison__col comparison__col--glass">
+            <span class="comparison__icon">💎</span>
+            <h3>Glass Neon</h3>
+            <span class="comparison__tag">Traditional</span>
+          </div>
+          <div class="comparison__col comparison__col--led">
+            <span class="comparison__icon">⚡</span>
+            <h3>LED Neon</h3>
+            <span class="comparison__tag">Modern</span>
+          </div>
+        </div>
+        <div class="comparison__row">
+          <span class="comparison__label">Brightness</span>
+          <span class="comparison__value">Warm, softer glow</span>
+          <span class="comparison__value">Bright, crisp output</span>
+        </div>
+        <div class="comparison__row">
+          <span class="comparison__label">Lifespan</span>
+          <span class="comparison__value">~15,000 hours</span>
+          <span class="comparison__value">~50,000 hours</span>
+        </div>
+        <div class="comparison__row">
+          <span class="comparison__label">Energy Use</span>
+          <span class="comparison__value">Higher consumption</span>
+          <span class="comparison__value">Up to 80% less energy</span>
+        </div>
+        <div class="comparison__row">
+          <span class="comparison__label">Weight</span>
+          <span class="comparison__value">Heavier, fragile</span>
+          <span class="comparison__value">Lightweight, flexible</span>
+        </div>
+        <div class="comparison__row">
+          <span class="comparison__label">Aesthetic</span>
+          <span class="comparison__value">Classic, artisanal</span>
+          <span class="comparison__value">Sleek, contemporary</span>
+        </div>
+        <div class="comparison__row">
+          <span class="comparison__label">Best For</span>
+          <span class="comparison__value">Heritage brands, bars, art</span>
+          <span class="comparison__value">Retail, offices, modern spaces</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Propositions -->
+  <section class="values" id="values">
+    <div class="container">
+      <div class="values__grid">
+        <div class="value-item">
+          <div class="value-item__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3 class="value-item__title">Design Online</h3>
+          <p class="value-item__desc">Create your custom illuminated sign entirely online. Upload your logo or design from scratch — no technical knowledge needed.</p>
+        </div>
+        <div class="value-item">
+          <div class="value-item__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+          </div>
+          <h3 class="value-item__title">Premium Craftsmanship</h3>
+          <p class="value-item__desc">Every piece is handcrafted by skilled artisans using the finest materials. We never compromise on quality or detail.</p>
+        </div>
+        <div class="value-item">
+          <div class="value-item__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </div>
+          <h3 class="value-item__title">Global Shipping</h3>
+          <p class="value-item__desc">We ship worldwide with fully insured express delivery. Your sign arrives ready to install, wherever you are.</p>
+        </div>
+        <div class="value-item">
+          <div class="value-item__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3 class="value-item__title">Personal Service</h3>
+          <p class="value-item__desc">Dedicated consultant for every project. From concept to installation, we guide you through every step of the process.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Works / Gallery -->
+  <section class="works" id="works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">Our Work</span>
+        <h2 class="section-header__title">Recent <span class="text--neon">Creations</span></h2>
+        <p class="section-header__desc">A selection of custom signs we've crafted for brands and spaces around the world.</p>
+      </div>
+    </div>
+
+    <div class="works__grid">
+      <div class="work-item work-item--tall">
+        <img src="https://images.unsplash.com/photo-1567095761054-7a1e94a1e4a2?w=600&h=800&fit=crop&q=80" alt="Neon bar sign" loading="lazy">
+        <div class="work-item__overlay">
+          <span class="work-item__cat">Glass Neon</span>
+          <h4 class="work-item__title">The Midnight Bar</h4>
+        </div>
+      </div>
+      <div class="work-item work-item--wide">
+        <img src="https://images.unsplash.com/photo-1520454974749-611b7248ffdb?w=800&h=500&fit=crop&q=80" alt="Retail LED sign" loading="lazy">
+        <div class="work-item__overlay">
+          <span class="work-item__cat">LED Neon</span>
+          <h4 class="work-item__title">Bloom Retail</h4>
+        </div>
+      </div>
+      <div class="work-item">
+        <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=500&h=500&fit=crop&q=80" alt="Office lightbox" loading="lazy">
+        <div class="work-item__overlay">
+          <span class="work-item__cat">Lightbox</span>
+          <h4 class="work-item__title">Vertex Offices</h4>
+        </div>
+      </div>
+      <div class="work-item">
+        <img src="https://images.unsplash.com/photo-1563891217861-7924b471faf1?w=500&h=500&fit=crop&q=80" alt="3D letters facade" loading="lazy">
+        <div class="work-item__overlay">
+          <span class="work-item__cat">3D Letters</span>
+          <h4 class="work-item__title">Nova Restaurant</h4>
+        </div>
+      </div>
+      <div class="work-item work-item--wide">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=500&fit=crop&q=80" alt="Moss wall installation" loading="lazy">
+        <div class="work-item__overlay">
+          <span class="work-item__cat">Moss Wall</span>
+          <h4 class="work-item__title">GreenSpace HQ</h4>
+        </div>
+      </div>
+      <div class="work-item work-item--tall">
+        <img src="https://images.unsplash.com/photo-1562564055-71e051d33c19?w=600&h=800&fit=crop&q=80" alt="Neon art piece" loading="lazy">
+        <div class="work-item__overlay">
+          <span class="work-item__cat">Glass Neon</span>
+          <h4 class="work-item__title">Prism Gallery</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">How It Works</span>
+        <h2 class="section-header__title">From Concept to <span class="text--neon">Illumination</span></h2>
+        <p class="section-header__desc">A seamless process to bring your illuminated signage to life.</p>
+      </div>
+
+      <div class="process__steps">
+        <div class="process-step">
+          <span class="process-step__num">01</span>
+          <div class="process-step__line"></div>
+          <h3 class="process-step__title">Design</h3>
+          <p class="process-step__desc">Share your idea or upload your logo. Our design team creates a custom visual mockup for your approval.</p>
+        </div>
+        <div class="process-step">
+          <span class="process-step__num">02</span>
+          <div class="process-step__line"></div>
+          <h3 class="process-step__title">Produce</h3>
+          <p class="process-step__desc">Skilled artisans handcraft your sign using premium materials — glass tubes, LED modules, acrylic, or preserved moss.</p>
+        </div>
+        <div class="process-step">
+          <span class="process-step__num">03</span>
+          <div class="process-step__line"></div>
+          <h3 class="process-step__title">Ship</h3>
+          <p class="process-step__desc">Your finished sign is carefully packed in a custom crate and shipped worldwide with full insurance coverage.</p>
+        </div>
+        <div class="process-step">
+          <span class="process-step__num">04</span>
+          <span class="process-step__dot"></span>
+          <h3 class="process-step__title">Install</h3>
+          <p class="process-step__desc">Follow our detailed installation guide for easy DIY mounting, or arrange professional installation at your location.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta" id="cta">
+    <div class="cta__bg">
+      <div class="cta__glow cta__glow--1"></div>
+      <div class="cta__glow cta__glow--2"></div>
+    </div>
+    <div class="cta__content">
+      <h2 class="cta__title">Ready to <span class="text--neon">Illuminate</span> Your Brand?</h2>
+      <p class="cta__desc">Let's create something extraordinary together. Tell us about your project and we'll get back to you within 24 hours.</p>
+      <div class="cta__actions">
+        <a href="#" class="btn btn--primary btn--lg" id="ctaPrimary">Start Your Project</a>
+        <a href="#" class="btn btn--outline btn--lg">View Pricing Guide</a>
+      </div>
+      <p class="cta__contact">
+        Prefer to talk? Call or WhatsApp us at <a href="tel:+8618565795360">+86 185 6579 5360</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="about">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">LUMO</a>
+          <p class="footer__tagline">Illuminate Your Brand.<br>Light. Form. Identity.</p>
+          <p class="footer__desc">Custom illuminated signage for modern brands & spaces. Premium craftsmanship, worldwide delivery.</p>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Products</h4>
+          <ul class="footer__links">
+            <li><a href="#">Glass Neon</a></li>
+            <li><a href="#">LED Neon</a></li>
+            <li><a href="#">2D & 3D Letters</a></li>
+            <li><a href="#">Lightboxes</a></li>
+            <li><a href="#">Moss & Plant Walls</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Company</h4>
+          <ul class="footer__links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Work</a></li>
+            <li><a href="#">Process</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Contact</h4>
+          <ul class="footer__links footer__links--contact">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              <a href="tel:+8618565795360">+86 185 6579 5360</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+              <a href="https://wa.me/8618565795360">WhatsApp</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:hello@lumo-signs.com">hello@lumo-signs.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 LUMO. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Imprint</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

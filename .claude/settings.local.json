@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.sygns.com)",
+      "WebSearch",
+      "WebFetch(domain:sygns.com)",
+      "Bash(python3 -m http.server 8080)",
+      "Bash(curl *)",
+      "Bash(npx --yes serve -l 8080 -n)",
+      "WebFetch(domain:localhost)"
+    ]
+  }
+}
